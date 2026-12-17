@@ -70,7 +70,7 @@ integers (Kaneda, Belaga–Mignotte). So 3n−1 on positives = 3n+1 on negatives
   K ≥ 1.375·10^11 should now hold unconditionally. We have not seen this stated in print. Also,
   re-running Hercher's m-bound computation with X0 = 2^71 may raise m ≥ 92 → see DIRECTIONS.md (A).
 - Halbeisen & Hungerbühler, *Optimal bounds for the length of rational Collatz cycles*, Acta
-  Arith. 78.3 (1997) 227–239: log2(3 + 1/M) < |Ω|/|Ω1| ≤ log2(3 + 1/m) with m = min, M = max.
+  Arith. 78.3 (1997), starting p. 227: log2(3 + 1/M) < |Ω|/|Ω1| ≤ log2(3 + 1/m) with m = min, M = max.
   [VERIFIED: paper first page; the inequality form via Martiny 2015 slides — SECONDARY]
 
 ### 2.4 The 3x+d family (our control systems)
