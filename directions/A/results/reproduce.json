@@ -1,0 +1,1208 @@
+{
+ "summary": {
+  "total": 121,
+  "gating": 116,
+  "gating_ok": 112,
+  "gating_failed": [
+   "SdW10 Lemma 16 table: K2(64) <",
+   "H23 Thm 23 step 3: eps <",
+   "H23 Thm 23 step 6: eps <",
+   "H23 Thm 23 step 7: eps <"
+  ],
+  "nongating_failed": [],
+  "flagged_nearest": []
+ },
+ "rows": [
+  {
+   "item": "SdW10 CF of delta (16 terms)",
+   "published": "[1, 1, 1, 2, 2, 3, 1, 5, 2, 23, 2, 2, 1, 1, 55, 1]",
+   "ours": "[1, 1, 1, 2, 2, 3, 1, 5, 2, 23, 2, 2, 1, 1, 55, 1]",
+   "ok": true,
+   "how": "exact",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Cor 2: q19",
+   "published": "397573379",
+   "ours": "397573379",
+   "ok": true,
+   "how": "exact",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Cor 2: q20",
+   "published": "6189245291",
+   "ours": "6189245291",
+   "ok": true,
+   "how": "exact",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Cor 2: q21",
+   "published": "6586818670",
+   "ours": "6586818670",
+   "ok": true,
+   "how": "exact",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 b",
+   "published": "0.64576",
+   "ours": "0.64576 (nearest None)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 c_2",
+   "published": "0.76479",
+   "ours": "0.76479 (nearest None)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 c_m < 0.30577 for m >= 30",
+   "published": "True",
+   "ours": "True",
+   "ok": true,
+   "how": "exact",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Cor 11 row n=34: m-range",
+   "published": "1..6",
+   "ours": "1..6",
+   "ok": true,
+   "how": "exact",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Cor 11 row n=34: q_n >",
+   "published": "2.6711e17",
+   "ours": "2.6711e17 (nearest 2.6712e17)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Cor 11 row n=33: m-range",
+   "published": "7..10",
+   "ours": "7..10",
+   "ok": true,
+   "how": "exact",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Cor 11 row n=33: q_n >",
+   "published": "1.3044e17",
+   "ours": "1.3044e17 (nearest 1.3044e17)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Cor 11 row n=32: m-range",
+   "published": "11..29",
+   "ours": "11..29",
+   "ok": true,
+   "how": "exact",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Cor 11 row n=32: q_n >",
+   "published": "6.2345e15",
+   "ours": "6.2345e15 (nearest 6.2345e15)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Cor 11 row n=31: m-range",
+   "published": "30..333",
+   "ours": "30..333",
+   "ok": true,
+   "how": "exact",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Cor 11 row n=31: q_n >",
+   "published": "5.7509e15",
+   "ours": "5.7509e15 (nearest 5.7509e15)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Cor 11 row n=30: m-range",
+   "published": "334..640",
+   "ours": "334..640",
+   "ok": true,
+   "how": "exact",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Cor 11 row n=30: q_n >",
+   "published": "4.8361e14",
+   "ours": "4.8361e14 (nearest 4.8362e14)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Cor 11 row n=29: m-range",
+   "published": "641..4367",
+   "ours": "641..4367",
+   "ok": true,
+   "how": "exact",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Cor 11 row n=29: q_n >",
+   "published": "4.3116e14",
+   "ours": "4.3116e14 (nearest 4.3117e14)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Cor 11 row n=28: m-range",
+   "published": "4368..8262",
+   "ours": "4368..8262",
+   "ok": true,
+   "how": "exact",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Cor 11 row n=28: q_n >",
+   "published": "5.2449e13",
+   "ours": "5.2449e13 (nearest 5.2449e13)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Cor 11 row n=27: m-range",
+   "published": "8263..62412",
+   "ours": "8263..62412",
+   "ok": true,
+   "how": "exact",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Cor 11 row n=27: q_n >",
+   "published": "1.1571e13",
+   "ours": "1.1571e13 (nearest 1.1572e13)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Cor 11 row n=26: m-range",
+   "published": "62413..225312",
+   "ours": "62413..225312",
+   "ok": true,
+   "how": "exact",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Cor 11 row n=26: q_n >",
+   "published": "6.1624e12",
+   "ours": "6.1624e12 (nearest 6.1624e12)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Cor 11 row n=25: m-range",
+   "published": "225313..345300",
+   "ours": "225313..345300",
+   "ok": true,
+   "how": "exact",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Cor 11 row n=25: q_n >",
+   "published": "5.4093e12",
+   "ours": "5.4093e12 (nearest 5.4093e12)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Cor 11 row n=24: m-range",
+   "published": "345301..648401",
+   "ours": "345301..648401",
+   "ok": true,
+   "how": "exact",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Cor 11 row n=24: q_n >",
+   "published": "7.5311e11",
+   "ours": "7.5311e11 (nearest 7.5311e11)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Cor 11 row n=23: m-range",
+   "published": "648402..4486354",
+   "ours": "648402..4486354",
+   "ok": true,
+   "how": "exact",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Cor 11 row n=23: q_n >",
+   "published": "1.3752e11",
+   "ours": "1.3752e11 (nearest 1.3753e11)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Cor 11 row n=22: m-range",
+   "published": "4486355..19683486",
+   "ours": "4486355..19683486",
+   "ok": true,
+   "how": "exact",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Cor 11 row n=22: q_n >",
+   "published": "6.5470e10",
+   "ours": "6.5470e10 (nearest 6.5471e10)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Cor 11 row n=21: m-range",
+   "published": "19683487..55451899",
+   "ours": "19683487..55451899",
+   "ok": true,
+   "how": "exact",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Cor 11 row n=21: q_n >",
+   "published": "6.5868e9",
+   "ours": "6.5868e9 (nearest 6.5868e9)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Cor 11 row n=20: m-range",
+   "published": "55451900..312750582",
+   "ours": "55451900..312750582",
+   "ok": true,
+   "how": "exact",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Cor 11 row n=20: q_n >",
+   "published": "6.1892e9",
+   "ours": "6.1892e9 (nearest 6.1892e9)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Lemma 14: K1(2) <",
+   "published": "3.0877e2",
+   "ours": "3.0877e2 (nearest 3.0876e2)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Lemma 14: k1(2) <",
+   "published": "61.456",
+   "ours": "61.456 (nearest 61.455)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Lemma 14: K1(10) <",
+   "published": "3.5858e4",
+   "ours": "3.5858e4 (nearest 3.5858e4)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Lemma 14: k1(10) <",
+   "published": "35.843",
+   "ours": "35.843 (nearest 35.842)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Lemma 14: K1(63) <",
+   "published": "4.8181e15",
+   "ours": "4.8181e15 (nearest 4.8181e15)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Lemma 14: k1(63) <",
+   "published": "19.158",
+   "ours": "19.158 (nearest 19.157)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Lemma 14: K1(64) <",
+   "published": "7.7350e15",
+   "ours": "7.7350e15 (nearest 7.7350e15)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Lemma 14: k1(64) <",
+   "published": "19.102",
+   "ours": "19.102 (nearest 19.101)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Lemma 14: K1(100) <",
+   "published": "1.7876e23",
+   "ours": "1.7876e23 (nearest 1.7876e23)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Lemma 14: k1(100) <",
+   "published": "17.798",
+   "ours": "17.798 (nearest 17.798)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Lemma 14: K1(511) <",
+   "published": "1.3035e106",
+   "ours": "1.3035e106 (nearest 1.3034e106)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Lemma 14: k1(511) <",
+   "published": "15.739",
+   "ours": "15.739 (nearest 15.738)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Lemma 14: K1(512) <",
+   "published": "2.0698e106",
+   "ours": "2.0698e106 (nearest 2.0698e106)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Lemma 14: k1(512) <",
+   "published": "15.738",
+   "ours": "15.738 (nearest 15.737)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Lemma 14: K1(1000) <",
+   "published": "1.6144e204",
+   "ours": "1.6144e204 (nearest 1.6144e204)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Lemma 14: k1(1000) <",
+   "published": "15.453",
+   "ours": "15.453 (nearest 15.453)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 n(m),A(m) for m=64..511 (endpoints)",
+   "published": "{(218, 55)}",
+   "ours": "{(218, 55)}",
+   "ok": true,
+   "how": "exact",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 q_(n(m)-1) for m=64..511 >",
+   "published": "1.3133e106",
+   "ours": "1.3133e106 (nearest 1.3134e106)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 n(m),A(m) for m=512..551 (endpoints)",
+   "published": "{(230, 100)}",
+   "ours": "{(230, 100)}",
+   "ok": true,
+   "how": "exact",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 q_(n(m)-1) for m=512..551 >",
+   "published": "1.7807e114",
+   "ours": "1.7807e114 (nearest 1.7807e114)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 n(m) changes exactly at m=512",
+   "published": "True",
+   "ours": "True",
+   "ok": true,
+   "how": "exact",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 n(m),A(m) for m=552..816 (endpoints)",
+   "published": "{(330, 964)}",
+   "ours": "{(330, 964)}",
+   "ok": true,
+   "how": "exact",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 q_(n(m)-1) for m=552..816 >",
+   "published": "2.6341e167",
+   "ours": "2.6341e167 (nearest 2.6342e167)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 n(m) changes exactly at m=552",
+   "published": "True",
+   "ours": "True",
+   "ok": true,
+   "how": "exact",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 n(m),A(m) for m=817..1340 (endpoints)",
+   "published": "{(528, 2436)}",
+   "ours": "{(528, 2436)}",
+   "ok": true,
+   "how": "exact",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 q_(n(m)-1) for m=817..1340 >",
+   "published": "2.3119e272",
+   "ours": "2.3119e272 (nearest 2.3119e272)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 n(m) changes exactly at m=817",
+   "published": "True",
+   "ours": "True",
+   "ok": true,
+   "how": "exact",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Lemma 16 table: j2(64) <",
+   "published": "1.4664",
+   "ours": "1.4664 (nearest 1.4663)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Lemma 16 table: J2(64) <",
+   "published": "5.9379e14",
+   "ours": "5.9379e14 (nearest 5.9379e14)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Lemma 16 table: k2(64) <",
+   "published": "1.5988",
+   "ours": "1.5988 (nearest 1.5988)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Lemma 16 table: K2(64) <",
+   "published": "6.4742e14",
+   "ours": "6.4741e14 (nearest 6.4741e14)",
+   "ok": false,
+   "how": "MISMATCH",
+   "gating": true,
+   "note": "printed k2 x m delta^m = 6.4742516e+14 -> 6.4742e14 when rounded to nearest: SdW10 evidently computed K2 from the rounded-up k2. Our direct value is 6.47410e14."
+  },
+  {
+   "item": "SdW10 Lemma 16 table: j2(67) <",
+   "published": "1.4547",
+   "ours": "1.4547 (nearest 1.4546)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Lemma 16 table: J2(67) <",
+   "published": "2.4553e15",
+   "ours": "2.4553e15 (nearest 2.4553e15)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Lemma 16 table: k2(67) <",
+   "published": "1.5810",
+   "ours": "1.5810 (nearest 1.5810)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Lemma 16 table: K2(67) <",
+   "published": "2.6686e15",
+   "ours": "2.6686e15 (nearest 2.6686e15)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Lemma 16 table: j2(68) <",
+   "published": "1.4510",
+   "ours": "1.4510 (nearest 1.4509)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Lemma 16 table: J2(68) <",
+   "published": "3.9396e15",
+   "ours": "3.9396e15 (nearest 3.9395e15)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Lemma 16 table: k2(68) <",
+   "published": "1.5754",
+   "ours": "1.5754 (nearest 1.5754)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Lemma 16 table: K2(68) <",
+   "published": "4.2776e15",
+   "ours": "4.2776e15 (nearest 4.2775e15)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Lemma 16 table: j2(90) <",
+   "published": "1.3881",
+   "ours": "1.3881 (nearest 1.3881)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Lemma 16 table: J2(90) <",
+   "published": "1.2542e20",
+   "ours": "1.2542e20 (nearest 1.2542e20)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Lemma 16 table: k2(90) <",
+   "published": "1.4817",
+   "ours": "1.4817 (nearest 1.4816)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Lemma 16 table: K2(90) <",
+   "published": "1.3388e20",
+   "ours": "1.3388e20 (nearest 1.3387e20)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Lemma 16 table: j2(91) <",
+   "published": "1.3859",
+   "ours": "1.3859 (nearest 1.3858)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Lemma 16 table: J2(91) <",
+   "published": "2.0068e20",
+   "ours": "2.0068e20 (nearest 2.0067e20)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Lemma 16 table: k2(91) <",
+   "published": "1.4784",
+   "ours": "1.4784 (nearest 1.4784)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Lemma 16 table: K2(91) <",
+   "published": "2.1408e20",
+   "ours": "2.1408e20 (nearest 2.1407e20)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Lemma 16 table: j2(100) <",
+   "published": "1.3677",
+   "ours": "1.3677 (nearest 1.3677)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Lemma 16 table: J2(100) <",
+   "published": "1.3737e22",
+   "ours": "1.3737e22 (nearest 1.3737e22)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Lemma 16 table: k2(100) <",
+   "published": "1.4518",
+   "ours": "1.4518 (nearest 1.4518)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Lemma 16 table: K2(100) <",
+   "published": "1.4582e22",
+   "ours": "1.4582e22 (nearest 1.4581e22)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Lemma 15: no m-cycles for m <=",
+   "published": "63",
+   "ours": "63",
+   "ok": true,
+   "how": "exact",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Lemma 17: no m-cycles for m <=",
+   "published": "68",
+   "ours": "68",
+   "ok": true,
+   "how": "exact",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "SdW10 Thm 3(d): K2(m) < 1.4784 m delta^m for 91 <= m <= 130 (spot range)",
+   "published": "True",
+   "ours": "True",
+   "ok": true,
+   "how": "exact",
+   "gating": false,
+   "note": ""
+  },
+  {
+   "item": "H23 Thm 23 step 1: m2",
+   "published": "47",
+   "ours": "47",
+   "ok": true,
+   "how": "exact",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "H23 Thm 23 step 1: eps <",
+   "published": "6.9e-32",
+   "ours": "6.9e-32 (nearest 6.8e-32)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "H23 Thm 23 step 1: K >",
+   "published": "5.2e15",
+   "ours": "5.2e15 (nearest 5.3e15)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "H23 Thm 23 step 2: m2",
+   "published": "67",
+   "ours": "67",
+   "ok": true,
+   "how": "exact",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "H23 Thm 23 step 2: eps <",
+   "published": "5.1e-36",
+   "ours": "5.1e-36 (nearest 5.0e-36)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "H23 Thm 23 step 2: K >",
+   "published": "3.97e17",
+   "ours": "3.97e17 (nearest 3.98e17)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "H23 Thm 23 step 3: m2",
+   "published": "77",
+   "ours": "77",
+   "ok": true,
+   "how": "exact",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "H23 Thm 23 step 3: eps <",
+   "published": "4.1e-38",
+   "ours": "4.0e-38 (nearest 4.0e-38)",
+   "ok": false,
+   "how": "MISMATCH",
+   "gating": true,
+   "note": "printed eps is 3.6% ABOVE the Thm 21 formula (weaker, still valid); same K results"
+  },
+  {
+   "item": "H23 Thm 23 step 3: K >",
+   "published": "4.64e18",
+   "ours": "4.64e18 (nearest 4.64e18)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "H23 Thm 23 step 4: m2",
+   "published": "82",
+   "ours": "82",
+   "ok": true,
+   "how": "exact",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "H23 Thm 23 step 4: eps <",
+   "published": "2.3e-39",
+   "ours": "2.3e-39 (nearest 2.2e-39)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "H23 Thm 23 step 4: K >",
+   "published": "2.74e19",
+   "ours": "2.74e19 (nearest 2.74e19)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "H23 Thm 23 step 5: m2",
+   "published": "86",
+   "ours": "86",
+   "ok": true,
+   "how": "exact",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "H23 Thm 23 step 5: eps <",
+   "published": "2.3e-40",
+   "ours": "2.3e-40 (nearest 2.2e-40)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "H23 Thm 23 step 5: K >",
+   "published": "7.76e19",
+   "ours": "7.76e19 (nearest 7.77e19)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "H23 Thm 23 step 6: m2",
+   "published": "88",
+   "ours": "88",
+   "ok": true,
+   "how": "exact",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "H23 Thm 23 step 6: eps <",
+   "published": "5.3e-41",
+   "ours": "5.2e-41 (nearest 5.1e-41)",
+   "ok": false,
+   "how": "MISMATCH",
+   "gating": true,
+   "note": "printed eps is 2.9% ABOVE the Thm 21 formula (weaker, still valid); same K results"
+  },
+  {
+   "item": "H23 Thm 23 step 6: K >",
+   "published": "2.05e20",
+   "ours": "2.05e20 (nearest 2.06e20)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "H23 Thm 23 step 7: m2",
+   "published": "91",
+   "ours": "91",
+   "ok": true,
+   "how": "exact",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "H23 Thm 23 step 7: eps <",
+   "published": "1.11e-43",
+   "ours": "1.23e-43 (nearest 1.23e-43)",
+   "ok": false,
+   "how": "MISMATCH",
+   "gating": true,
+   "note": "printed eps is 10% BELOW the Thm 21 formula (m2 = m case, no X0 term); not reproduced by truncated-K, '+1'-typo or tail-only variants (see eps_variants in results); the resulting K (smallest denominator) is identical for both values"
+  },
+  {
+   "item": "H23 Thm 23 step 7: K >",
+   "published": "7.94e21",
+   "ours": "7.94e21 (nearest 7.94e21)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "H23 Thm 23: chain length",
+   "published": "7",
+   "ours": "7",
+   "ok": true,
+   "how": "exact",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "H23 Thm 23: final K exceeds SdW upper bound 2.2e20 (and K2(91))",
+   "published": "True",
+   "ours": "True",
+   "ok": true,
+   "how": "exact",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "H23 Remark 28: X0 needed (Eliahou bound) = c*2^60, c",
+   "published": "3781",
+   "ours": "3781",
+   "ok": true,
+   "how": "exact",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "H23 Remark 28: X0 needed (Thm 27) = c*2^60, c",
+   "published": "2836",
+   "ours": "2836",
+   "ok": true,
+   "how": "exact",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "H23 Remark 28: eps 1/(3 log2 X0) at 3781*2^60",
+   "published": "1.1032e-22",
+   "ours": "1.1032e-22 (nearest 1.1032e-22)",
+   "ok": true,
+   "how": "directed",
+   "gating": true,
+   "note": ""
+  },
+  {
+   "item": "H23 Table 1: m <= 98 -> K >",
+   "published": "7.76e19",
+   "ours": "7.76e19 (nearest 7.77e19)",
+   "ok": true,
+   "how": "directed",
+   "gating": false,
+   "note": ""
+  },
+  {
+   "item": "H23 Table 1: the 7.76e19 level ends at m = 98",
+   "published": "True",
+   "ours": "True",
+   "ok": true,
+   "how": "exact",
+   "gating": false,
+   "note": ""
+  },
+  {
+   "item": "H23 Table 1: m <= 117 -> K >",
+   "published": "2.74e19",
+   "ours": "2.74e19 (nearest 2.74e19)",
+   "ok": true,
+   "how": "directed",
+   "gating": false,
+   "note": ""
+  },
+  {
+   "item": "H23 Table 1: the 2.74e19 level ends at m = 117",
+   "published": "True",
+   "ours": "True",
+   "ok": true,
+   "how": "exact",
+   "gating": false,
+   "note": ""
+  }
+ ],
+ "h23_chain": [
+  {
+   "m2": 47,
+   "eps_hi": 6.804238709388557e-32,
+   "K_in": 700000000000,
+   "K_out": 5267319278509397
+  },
+  {
+   "m2": 67,
+   "eps_hi": 5.001377778240934e-36,
+   "K_in": 5267319278509397,
+   "K_out": 397560349370386783
+  },
+  {
+   "m2": 77,
+   "eps_hi": 3.950471472130329e-38,
+   "K_in": 397560349370386783,
+   "K_out": 4640282259296926456
+  },
+  {
+   "m2": 82,
+   "eps_hi": 2.2368345570208778e-39,
+   "K_in": 4640282259296926456,
+   "K_out": 27444133206411171953
+  },
+  {
+   "m2": 86,
+   "eps_hi": 2.2308573866210737e-40,
+   "K_in": 27444133206411171953,
+   "K_out": 77692117359936589403
+  },
+  {
+   "m2": 88,
+   "eps_hi": 5.140573245171448e-41,
+   "K_in": 77692117359936589403,
+   "K_out": 205632218873398596256
+  },
+  {
+   "m2": 91,
+   "eps_hi": 1.2297915799623532e-43,
+   "K_in": 205632218873398596256,
+   "K_out": 7941964418702608664581
+  }
+ ],
+ "eps_variants": [
+  {
+   "step": 1,
+   "published": "6.9e-32",
+   "formula": "6.80e-32",
+   "truncated_K_input": "6.80e-32",
+   "proof_typo_plus1": "6.69e-32",
+   "tail_only": "1.05e-37"
+  },
+  {
+   "step": 2,
+   "published": "5.1e-36",
+   "formula": "5.00e-36",
+   "truncated_K_input": "5.07e-36",
+   "proof_typo_plus1": "4.85e-36",
+   "tail_only": "2.14e-43"
+  },
+  {
+   "step": 3,
+   "published": "4.1e-38",
+   "formula": "3.95e-38",
+   "truncated_K_input": "3.96e-38",
+   "proof_typo_plus1": "3.75e-38",
+   "tail_only": "1.14e-41"
+  },
+  {
+   "step": 4,
+   "published": "2.3e-39",
+   "formula": "2.24e-39",
+   "truncated_K_input": "2.24e-39",
+   "proof_typo_plus1": "2.07e-39",
+   "tail_only": "1.93e-48"
+  },
+  {
+   "step": 5,
+   "published": "2.3e-40",
+   "formula": "2.23e-40",
+   "truncated_K_input": "2.23e-40",
+   "proof_typo_plus1": "1.94e-40",
+   "tail_only": "1.03e-48"
+  },
+  {
+   "step": 6,
+   "published": "5.3e-41",
+   "formula": "5.14e-41",
+   "truncated_K_input": "5.15e-41",
+   "proof_typo_plus1": "4.12e-41",
+   "tail_only": "1.46e-53"
+  },
+  {
+   "step": 7,
+   "published": "1.11e-43",
+   "formula": "1.23e-43",
+   "truncated_K_input": "1.45e-43",
+   "proof_typo_plus1": "1.23e-43",
+   "tail_only": "1.23e-43"
+  }
+ ]
+}
