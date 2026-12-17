@@ -17,8 +17,7 @@ of every stage. One line per item; link to the report that supports it.
 - `[VERIFIED NUMERICALLY]` d = 1, every parity vector with k ≤ 10: only the trivial cycle and its
   repetitions. (A pipeline check, not a result — far weaker than the known bounds.)
 - `[PROVED]` (standard) d = 1, positive cycle ⇒ 3^k < 2^S ≤ 4^k, from 2^S = Π(3 + 1/n_i).
-- `[INFERENCE]` K ≥ 1.375·10^11 odd elements, from Hercher 2023 (condition X0 ≥ 3·2^69) and
-  Barina 2025 (X0 = 2^71). Not yet seen in print. To be confirmed by direction A.
+- ~~`[INFERENCE]` K ≥ 1.375·10^11~~ — **confirmed by direction A**, see below (A1).
 
 ## Survived (lemmas that passed the filter, the numerics and review)
 
@@ -49,10 +48,93 @@ type system for anything stated against these definitions — use them.
 `e i` is the exponent of the step `n i ↦ n (i+1)`). Lean core only — do **not** add a Mathlib
 dependency without asking the owner; the current project builds in seconds from a bare toolchain.
 
+### A — Diophantine bounds at X0 = 2^71 (PR #4, merged 2026-12-18)
+
+- `[PROVED, conditional on Hercher 2023 Cor 29 (computer-assisted, not re-run) + Barina 2025]`
+  Every nontrivial positive cycle has **K ≥ 137 528 045 312** odd elements (= q23, the 23rd
+  continued-fraction denominator of log2 3). This confirms the Stage-0 `[INFERENCE]`.
+  Without the computer-assisted step: K ≥ 72 057 431 991. → `directions/A/report.md` A1
+- `[PROVED, given Hercher 2023 Thm 21 (as corrected) + Simons–de Weger 2010]` With X0 = 2^71:
+  K ≥ q43 = 2.0563·10^20 for 92 ≤ m ≤ 100; K ≥ q41 = 7.769·10^19 for 101 ≤ m ≤ 124;
+  K ≥ q39 = 2.744·10^19 for 125 ≤ m ≤ 186; K ≥ q37 = 4.640·10^18 for 187 ≤ m ≤ 240.
+  **Stronger than the Thm-21 rows of H23 Table 1.** → A2
+- `[PROVED, given H23 Thm 21 + SdW10 Lemma 16]` At X0 = 2^71 a nontrivial **92-cycle must have
+  exactly** (K, L) = (205 632 218 873 398 596 256, 120 287 136 981 023 372 109), i.e.
+  (K+L)/K = p43/q43. A single surviving candidate. → A4
+
+**Manager verification:** every backbone number recomputed independently at 260-digit precision —
+q23/q37/q39/q41/q43 are the convergent denominators claimed; q23 is the smallest denominator
+(convergents **and** semiconvergents) giving a fraction above log2 3 within 1.1032·10^-22;
+p43 − q43 = L exactly; p43/q43 − log2 3 = 6.24468·10^-43; a44 = 37; q43 + q44 = 7.942·10^21;
+2^71 ≥ 1536·2^60 = 3·2^69.
+
+### C — Mechanical (balanced / Sturmian) parity vectors (PR #3, merged 2026-12-18)
+
+- `[PROVED]` **Lemma C1.** For a mechanical vector A^(t)_i = ⌊(iS+t)/k⌋ with g = gcd(k,S),
+  k' = k/g, S' = S/g: Σ(A)/D(k,S) = Σ(A')/D(k',S') and gcd(Σ(A'), |D(k',S')|) = 1. Hence any
+  cycle of T_d on a mechanical vector forces **D(k',S') | d**, and primitive positive cycles
+  correspond exactly to coprime solutions of 2^S − 3^k = d. For **d = 1 and n_0 > 0** this forces
+  2^{S'} − 3^{k'} = 1, i.e. (k',S') = (1,2): **no nontrivial positive mechanical cycles of 3n+1.**
+  → `directions/C/report.md`
+  - *d = 1 line:* Step 6(a), D(k',S') | d with d = 1 ⇒ 2^{S'} − 3^{k'} = ±1.
+  - *n_0 > 0 line:* Step 6(b), Σ(A') > 0 rules out the −1 case (which is exactly the d = −1 /
+    negative-cycle side: n_0 = −1 and n_0 = −5).
+
+**Manager verification (own code):** gcd(Σ, |D|) = 1 on every coprime (k,S) for k ≤ 160; the
+non-coprime formula gcd = |D(k,S)/D(k',S')| for k ≤ 120; a direct search over mechanical vectors
+for d = 1 up to **k = 200** finds only n_0 = 1; exactly **13 control cycles are mechanical, 12 of
+them with d ≠ 1** (so the family is not too thin to be informative); gcd = 1 at the convergents of
+log2 3 up to k = 665.
+
+**Prior art — read before building on this.** arXiv:2101.04067, *Collatz Cycles and 3n+c Cycles*,
+studies the same family (⌊jn/l⌋ and ⌈jn/l⌉ difference vectors, with the same gcd(l,n) reduction).
+Its Lemma 3 gives the minimality of the balanced vector, and §3 asserts that these vectors are
+"used up" by the cycles with c = 2^l − 3^n and that two cycles with different c cannot share a
+parity vector — but by example and a ratio argument, not a proof; its only fully stated
+exact-value result is a Catalan-based remark that c = 1 gives only (l,n) = (2,1). It does **not**
+prove the gcd/coprimality property, and it has no numbered theorems ("most lemmas are omitted").
+So the phenomenon is not new; Lemma C1's rigorous coprimality proof appears to be. Any write-up
+must cite this paper and position the contribution against it. [VERIFIED: fetched 2026-12-18]
+
+### B — Modular / p-adic structure (PR #2, merged 2026-12-18)
+
+- `[PROVED]` **Rotation structure.** From 2^{e_1}Σ(A') = 3Σ(A) + D(k,S): for p | D(k,S) the
+  zero-set {A : Σ(A) ≡ 0 mod p} is a **union of full cyclic orbits**, so the effective number of
+  independent trials for hitting 0 mod p is the necklace count N_orb(k,S), not C(S−1,k−1).
+  This is the right denominator for any future counting heuristic. → `directions/B/report.md`
+- `[PROVED]` No 2-adic or 3-adic obstruction exists: gcd(D, 6) = gcd(Σ, 6) = 1 always.
+- `[PROVED]` **Lemma B.1** (auxiliary only). For odd k and S = k+2: 5 | D(k,k+2) while
+  Σ(A) ≢ 0 (mod 5) for every valid A, so T_d has no such cycle when 5 ∤ d.
+  Has a d = 1 line (5 ∤ d) but **no n_0 > 0 line**.
+
+**Manager verification:** 5 | D(k,k+2) for all odd k ≤ 201 and for no even k; the residues of Σ
+mod 5 over all valid A with S = k+2, odd k ≤ 15, are exactly {1,2,3,4}; B's closed form
+3^−(k−1)Σ ≡ ((−1)^a − 3(−1)^b)/2 matches on every vector for odd k ≤ 13; brute force finds cycles
+with odd k, S = k+2 only for d = ±5 — as the lemma predicts.
+
 ## Killed (ideas that failed, and why — so nobody repeats them)
 
-_none yet_
+- **"Barina's X0 = 2^71 raises Hercher's m ≥ 92."** It does not. The method still stops at m ≤ 91;
+  m = 92 needs X0 ≥ 2^73.87 and m ≥ 101 needs 2^76.07. Direction A is bound to the growth rate of
+  the computational verification limit. → `directions/A/report.md` A3, `directions/A/obstacle.md`
+- **Single-prime modular obstructions to D | Σ for d = 1.** Dead. In the exhaustive d = 1 scan
+  (k ≤ 14), 76/76 triples (k,S,p) with p ≤ N_orb(k,S) are hit; every unhit triple has
+  p > N_orb(k,S) and matches a Poisson model. Every prime tested for k ≥ 14, including the
+  adversarial convergents and k = 50, 100, is hit. → `directions/B/report.md`
+- **Lemma B.1 as a route for 3n+1.** For d = 1 with n_0 > 0 the product-identity range
+  S_min(k) ≤ S ≤ 2k meets S = k+2 only at k = 3 (manager-verified for odd k ≤ 59), so it excludes
+  essentially nothing in the target case.
 
 ## Inconclusive
 
-_none yet_
+- **Hercher 2023 Thm 23 epsilon values.** Direction A could not reproduce 4 of 116 published
+  numbers (steps 3, 6 at +3–4%; step 7 printed ~10% *below* what the Thm 21 formula gives), and
+  reports its pre-registered test F1 as failed-as-written rather than loosening it. **Likely
+  explanation (manager):** A used the formula as repaired by the JIS corrigendum, while the
+  printed values predate it — the corrigendum repairs the derivation of the intermediate
+  inequality and neither restates Thm 21 nor mentions Thm 23 or Table 1. To be settled by
+  recomputing the printed values from the *pre*-corrigendum formula before anyone contacts the
+  author. None of A1–A5 depends on the disputed values, and A3 is a negative result.
+- **Mathlib** is unavailable in the agent sandboxes (`cache.mathlib.org` blocked). The Lean
+  library is core-only (v4.37.0) and builds in seconds from a bare toolchain — keep it that way
+  unless the owner allows the host.
