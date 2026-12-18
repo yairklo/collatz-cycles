@@ -52,6 +52,30 @@ integers (Kaneda, Belaga–Mignotte). So 3n−1 on positives = 3n+1 on negatives
   + generalization of Steiner/Simons. [VERIFIED: journal abstract]
   Updated to m ≥ 76 with a later X0 (2010); m ≥ 83 with X0 known in 2022.
   [VERIFIED: Hercher 2023 abstract]
+> ### ⚠ 2026 UPDATE — THE m-BOUND HAS MOVED WELL PAST 91. READ THIS FIRST.
+> This brief was written on 2026-12-17 with m ≤ 91 as the state of the art. That was **wrong**:
+> the bound moved several times during 2026, after the manager's knowledge cutoff, and the
+> stage-0 searches did not surface it. Current picture, checked 2026-12-18:
+> - **Hercher, m ≤ 91** (JIS 26, Art. 23.3.5, 2023) — **corrigendum dated 14 June 2026**; the
+>   error it repairs was found by **Xinjun Wang**. [VERIFIED]
+> - **Wang, m ≤ 95**, *Integers* (2026). Peer-reviewed journal. [SECONDARY — seen in another
+>   project's reference list; confirm against the journal before citing]
+> - **Alick, m ≤ 101** — Lean 4, kernel-checked: `Collatz.no_101_cycle_2_71` proves every positive
+>   cycle other than 1→2→1 has **≥ 102 local minima**, from two hypotheses (Barina's X0 = 2^71 and
+>   Rhin's bound, both parameters of the theorem, not axioms). Axiom audit: only propext,
+>   Classical.choice, Quot.sound; no `sorry`, no `native_decide`, CI-enforced. **Not refereed**;
+>   written with AI assistance. Method: a "two-rise bound" (finite 2-adic computation, kernel-checked
+>   for N ≤ 23 446) plus a "chain bound" on consecutive minima, with per-m certificates for
+>   m = 92..101. Its worst case is m = 101 at K = q41 = 77 692 117 359 936 589 403.
+>   github.com/justinalick/collatz-m-cycles-101-lean [VERIFIED: repo page]
+> - **Sadeghi (2026)**: an independent Lean proof through m ≤ 91. [SECONDARY: MathWorld]
+> - Claims of **m ≤ 110** and **m ≤ 126** exist as self-published, AI-generated pre-releases
+>   (github LeeMarshall1113/collatz-m-cycles; Abd0r/collatz-m-cycles-launch-gate). **Unverified —
+>   do not cite, and do not assume they are wrong either.** [VERIFIED: the claims exist]
+>
+> **Consequence for this project:** direction A's Stage-2 result (m ≥ 93) is **superseded**, and
+> Alick's method is essentially A's, further developed. See RESULTS.md.
+
 - **Hercher (2023)**: no nontrivial m-cycles for **m ≤ 91**. *There are no Collatz m-cycles with
   m ≤ 91*, J. Integer Sequences 26 (2023), Article 23.3.5; arXiv:2201.00406 (v1–v2 said m ≤ 90).
   **A corrigendum exists** (error in the proof of Theorem 21) — read it together with the paper:

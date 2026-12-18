@@ -50,8 +50,27 @@ dependency without asking the owner; the current project builds in seconds from 
 
 ### A — Stage 2: the single m = 92 candidate (PR #5, merged 2026-12-18) — **PENDING REVIEW**
 
-> **Not settled. Do not build on S5/S6 or cite them until the R role has reviewed them.**
-> The agent requested this review itself.
+> **SUPERSEDED (found 2026-12-18, after the merge). Do not cite S6 as a new result.**
+> The published/formalised state of the art is far ahead: **Wang, m ≤ 95** (*Integers*, 2026) and
+> **Alick, m ≤ 101** (Lean 4, kernel-checked, same two hypotheses — X0 = 2^71 and Rhin's bound —
+> no `sorry`, standard axioms only, unrefereed). Alick's method is essentially A's: a 2-adic
+> "two-rise bound" plus a "chain bound" on consecutive minima, with per-m certificates for
+> m = 92..101 — his worst case is m = 101 at K = q41, a value that appears in A2 below. Claims of
+> m ≤ 110 and m ≤ 126 also exist as unverified AI-generated pre-releases. See the 2026 UPDATE box
+> at the top of LITERATURE.md.
+>
+> **This is the manager's error.** LITERATURE.md was built with m ≤ 91 as the state of the art and
+> every agent was briefed on that. The 2026 work post-dates the manager's knowledge cutoff and the
+> stage-0 searches did not find it. **Lesson for this repository: before any stage that aims to
+> beat a specific published number, search for that number's current value first, and treat a
+> knowledge cutoff as a guarantee of being out of date.**
+>
+> **What survives:** A3 (X0 = 2^71 alone does not raise m ≤ 91) is independently corroborated by a
+> third party's re-run (github egbenedict/collatz-research). S1–S4 and the pinning machinery are
+> sound as far as verified. The claimed discrepancy in H23 Thm 23 step 7 is a *different* number
+> from the one Wang's corrigendum repairs, so it may still be open — check Wang's paper.
+> **Stage 3 as planned (m = 93..101) is cancelled: it would reproduce Alick's certificates.**
+> R's review is still worth running on the method, but not to establish priority.
 
 - `[PROVED, computer-assisted — PENDING R REVIEW]` **Theorem S5.** No cycle of 3n+1 on positive
   integers has m = 92 with (K, L) = (q43, p43 − q43). Method: the block product identity plus the
