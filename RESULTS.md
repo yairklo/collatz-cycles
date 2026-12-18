@@ -48,6 +48,44 @@ type system for anything stated against these definitions — use them.
 `e i` is the exponent of the step `n i ↦ n (i+1)`). Lean core only — do **not** add a Mathlib
 dependency without asking the owner; the current project builds in seconds from a bare toolchain.
 
+### A — Stage 2: the single m = 92 candidate (PR #5, merged 2026-12-18) — **PENDING REVIEW**
+
+> **Not settled. Do not build on S5/S6 or cite them until the R role has reviewed them.**
+> The agent requested this review itself.
+
+- `[PROVED, computer-assisted — PENDING R REVIEW]` **Theorem S5.** No cycle of 3n+1 on positive
+  integers has m = 92 with (K, L) = (q43, p43 − q43). Method: the block product identity plus the
+  K-budget pin the global minimum to log2 n_1 ∈ [73.25042, 73.34002]; a 2-adic window search over
+  the first block leaves 75 943 integers; 74 842 fall below the envelope (S3) and 1 101 have a
+  later minimum below n_1. No survivor. An independent second route (2-adic congruences on the
+  first two blocks, no identity windows) agrees. → `directions/A/report_stage2.md`
+- `[PROVED, given A4 + Barina 2025 + S5 — PENDING R REVIEW]` **Corollary S6.** No nontrivial
+  92-cycle at X0 = 2^71, hence with H23: **every nontrivial cycle has m ≥ 93.** One better than
+  Hercher 2023. X0 enters only through A4 (the candidate list); S5 itself does not use X0.
+- `[PROVED]` **Lemma S1 (block product identity), auxiliary for all d.**
+  2^{K+L}/3^K = ∏ (n_{i+1} + d)/(n_{i+1} + d·2^{−l_i}). Its d = 1 form gives τ_i with Στ_i = λ and
+  0 < τ_i < log(1 + 1/n_i) — this is what pins a given (K, L, m) to a thin window. **A usable tool
+  independently of S5.**
+
+**Manager verification (own code, Decimal, no shared code):** λ = 8.90075522456563915e-23 matches
+to every printed digit; gcd(K, K+L) = 1; **Lemma S1 verified in exact rational arithmetic on all
+114 controls that have a local minimum, 0 failures**, with an independently written block
+decomposition; the pinning window reproduces from τ_1 ∈ [λ − R, λ] alone, giving exactly
+[73.25042, 73.34002]. The pinned minimum lies **above** 2^71, confirming that no size-only argument
+can exclude this pair and that integrality is essential.
+
+**What the manager could NOT verify, and the caveats for R:**
+1. **The search itself was not re-run here** — `directions/A/` requires `mpmath`, which is not
+   installed and cannot be installed in this environment. A result meant to be checkable by
+   outsiders must not depend on it: port the interval arithmetic to the standard library.
+2. **The envelope (Lemma S3) does most of the work** — it discards 74 842 of 75 943 candidates —
+   and is exactly what calibration C3 does *not* test (the agent says so itself). Route B shares
+   e_2 and e_3 with route A, so it is not independent of the envelope either. **R should start here.**
+3. **"Only the test harness was fixed" is not verifiable from the repository.** The pre-registered
+   criteria are in their own earlier commit (3fdf862, good), but all code and results landed in a
+   single commit (45dba96), so the claim that `single_candidate.py` was untouched between the main
+   run and the passing C3 run rests on the agent's word.
+
 ### A — Diophantine bounds at X0 = 2^71 (PR #4, merged 2026-12-18)
 
 - `[PROVED, conditional on Hercher 2023 Cor 29 (computer-assisted, not re-run) + Barina 2025]`
@@ -127,14 +165,16 @@ with odd k, S = k+2 only for d = ±5 — as the lemma predicts.
 
 ## Inconclusive
 
-- **Hercher 2023 Thm 23 epsilon values.** Direction A could not reproduce 4 of 116 published
-  numbers (steps 3, 6 at +3–4%; step 7 printed ~10% *below* what the Thm 21 formula gives), and
-  reports its pre-registered test F1 as failed-as-written rather than loosening it. **Likely
-  explanation (manager):** A used the formula as repaired by the JIS corrigendum, while the
-  printed values predate it — the corrigendum repairs the derivation of the intermediate
-  inequality and neither restates Thm 21 nor mentions Thm 23 or Table 1. To be settled by
-  recomputing the printed values from the *pre*-corrigendum formula before anyone contacts the
-  author. None of A1–A5 depends on the disputed values, and A3 is a negative result.
+- **Hercher 2023 Thm 23 epsilon values — still open, and the manager's hypothesis is refuted.**
+  Direction A could not reproduce 4 of 116 published numbers (steps 3, 6 printed 3–4% *above* the
+  formula — weaker but valid; step 7 printed ~10% *below* it). The manager proposed the JIS
+  corrigendum as the explanation. **Stage 2 ruled that out:** the statement of Thm 21 is identical
+  in arXiv v1, v2, v3 and in the corrigendum, which only re-derives it; 0 of 384 arithmetic
+  conventions reproduce all seven v3 values; the v1/v2 chain *does* reproduce with the same
+  formula. The v3 step-7 value would need v larger by 0.196%, which no convention produces. So one
+  printed value in H23 appears to be below what its own theorem gives. It is harmless — the
+  smallest denominator is 7.94e21 either way, which is the K that H23 prints — and none of A1–A6
+  depends on it. **Nobody has been contacted; that is the owner's call.**
 - **Mathlib** is unavailable in the agent sandboxes (`cache.mathlib.org` blocked). The Lean
   library is core-only (v4.37.0) and builds in seconds from a bare toolchain — keep it that way
   unless the owner allows the host.
