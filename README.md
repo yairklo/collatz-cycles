@@ -47,7 +47,16 @@ Our case: **d = 1 and n_0 > 0** (hence 2^S > 3^k).
 Useful facts (all tested in `tests/test_core.py`):
 - Product identity: 2^S = Π (3 + d/n_i). For d = 1, n_i ≥ 1 this gives 3^k < 2^S ≤ 4^k, i.e.
   S_min(k) ≤ S ≤ 2k.
-- **m-cycle** (Simons–de Weger, Hercher): m = number of local minima = **#{i : e_i ≥ 2}**.
+- **m-cycle** (Simons–de Weger, Hercher): **m = the number of blocks = #{i : e_i ≥ 2}**, i.e. the
+  number of *descents* — accelerated steps that divide by 4 or more. In the Terras picture a block
+  is a maximal run of k_i o-steps followed by a maximal run of l_i e-steps (k_i, l_i ≥ 1), and each
+  block contains exactly one accelerated step with e_i ≥ 2, namely its last one.
+  **Do not read m as "the number of strict local minima".** The literature glosses it that way, and
+  that gloss is correct only when every block has k_i ≥ 2. A block with k_i = 1 is a pure fall, and
+  the element between two consecutive falls is not a local minimum. On `controls/cycles.json` the
+  two counts differ for **85 of the 115 cycles** (e.g. d = 5, n_0 = 347: 7 blocks but 4 strict local
+  minima; the trivial cycle: 1 block, 0 strict local minima). Always compute m as #{i : e_i ≥ 2};
+  that is the `m` field of the control set.
 - Cycles of 3n+d on negative integers = cycles of 3n−d on positive integers. In particular
   3n−1 = 3n+1 on negatives (cycles through −1, −5, −17).
 - Worked example of why the filter matters: for 3n+5 the cycle 19 → 31 → 49 → 19 has k = 3, S = 5,
