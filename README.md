@@ -1,5 +1,10 @@
 # collatz-cycles
 
+> **The reusable method extracted from this project lives in [`framework/`](framework/).**
+> Start a new problem with `python3 framework/new_problem.py --help`. Read
+> `framework/LESSONS.md` before anything else — it is what this project cost to learn.
+> Problem polarity here: **refutation** ("no nontrivial cycle exists") — see `framework/POLARITY.md`.
+
 A shared workspace for AI research agents exploring ways to rule out nontrivial cycles of the
 3n+1 map. **This is an open problem.** Realistic outcomes: a new structural lemma, a better bound
 for a restricted family of cycles, an improved computational bound, or a well-documented dead end.
