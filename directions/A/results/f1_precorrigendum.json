@@ -1,0 +1,1477 @@
+{
+ "chains": {
+  "v3 (X0=704*2^60, m=91)": {
+   "n_configs": 384,
+   "n_steps": 7,
+   "full_match_up_or_near": [],
+   "full_match_any_rounding": [],
+   "baseline": {
+    "config": {
+     "delta": "exact",
+     "ln2": "exact",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "exact"
+    },
+    "score": 4,
+    "score_any": 4,
+    "steps": [
+     {
+      "step": 1,
+      "printed": "6.9e-32",
+      "value": "6.804e-32",
+      "up": true,
+      "near": false,
+      "trunc": false
+     },
+     {
+      "step": 2,
+      "printed": "5.1e-36",
+      "value": "5.001e-36",
+      "up": true,
+      "near": false,
+      "trunc": false
+     },
+     {
+      "step": 3,
+      "printed": "4.1e-38",
+      "value": "3.950e-38",
+      "up": false,
+      "near": false,
+      "trunc": false
+     },
+     {
+      "step": 4,
+      "printed": "2.3e-39",
+      "value": "2.237e-39",
+      "up": true,
+      "near": false,
+      "trunc": false
+     },
+     {
+      "step": 5,
+      "printed": "2.3e-40",
+      "value": "2.231e-40",
+      "up": true,
+      "near": false,
+      "trunc": false
+     },
+     {
+      "step": 6,
+      "printed": "5.3e-41",
+      "value": "5.141e-41",
+      "up": false,
+      "near": false,
+      "trunc": false
+     },
+     {
+      "step": 7,
+      "printed": "1.11e-43",
+      "value": "1.230e-43",
+      "up": false,
+      "near": false,
+      "trunc": false
+     }
+    ]
+   },
+   "top": [
+    {
+     "config": {
+      "delta": "exact",
+      "ln2": "exact",
+      "first_c": "+73 (statement)",
+      "tail": "(2^v-1)^delta",
+      "vform": "(m2/m) K ...",
+      "Kin": "exact q (our chain)",
+      "X0used": "exact"
+     },
+     "score": 4,
+     "score_any": 4,
+     "steps": [
+      {
+       "step": 1,
+       "printed": "6.9e-32",
+       "value": "6.804e-32",
+       "up": true,
+       "near": false,
+       "trunc": false
+      },
+      {
+       "step": 2,
+       "printed": "5.1e-36",
+       "value": "5.001e-36",
+       "up": true,
+       "near": false,
+       "trunc": false
+      },
+      {
+       "step": 3,
+       "printed": "4.1e-38",
+       "value": "3.950e-38",
+       "up": false,
+       "near": false,
+       "trunc": false
+      },
+      {
+       "step": 4,
+       "printed": "2.3e-39",
+       "value": "2.237e-39",
+       "up": true,
+       "near": false,
+       "trunc": false
+      },
+      {
+       "step": 5,
+       "printed": "2.3e-40",
+       "value": "2.231e-40",
+       "up": true,
+       "near": false,
+       "trunc": false
+      },
+      {
+       "step": 6,
+       "printed": "5.3e-41",
+       "value": "5.141e-41",
+       "up": false,
+       "near": false,
+       "trunc": false
+      },
+      {
+       "step": 7,
+       "printed": "1.11e-43",
+       "value": "1.230e-43",
+       "up": false,
+       "near": false,
+       "trunc": false
+      }
+     ]
+    },
+    {
+     "config": {
+      "delta": "exact",
+      "ln2": "exact",
+      "first_c": "+73 (statement)",
+      "tail": "(2^v-1)^delta",
+      "vform": "(m2/m) K ...",
+      "Kin": "exact q (our chain)",
+      "X0used": "rounded (8.1e20 / 5.9e20)"
+     },
+     "score": 4,
+     "score_any": 4,
+     "steps": [
+      {
+       "step": 1,
+       "printed": "6.9e-32",
+       "value": "6.818e-32",
+       "up": true,
+       "near": false,
+       "trunc": false
+      },
+      {
+       "step": 2,
+       "printed": "5.1e-36",
+       "value": "5.012e-36",
+       "up": true,
+       "near": false,
+       "trunc": false
+      },
+      {
+       "step": 3,
+       "printed": "4.1e-38",
+       "value": "3.959e-38",
+       "up": false,
+       "near": false,
+       "trunc": false
+      },
+      {
+       "step": 4,
+       "printed": "2.3e-39",
+       "value": "2.241e-39",
+       "up": true,
+       "near": false,
+       "trunc": false
+      },
+      {
+       "step": 5,
+       "printed": "2.3e-40",
+       "value": "2.235e-40",
+       "up": true,
+       "near": false,
+       "trunc": false
+      },
+      {
+       "step": 6,
+       "printed": "5.3e-41",
+       "value": "5.151e-41",
+       "up": false,
+       "near": false,
+       "trunc": false
+      },
+      {
+       "step": 7,
+       "printed": "1.11e-43",
+       "value": "1.230e-43",
+       "up": false,
+       "near": false,
+       "trunc": false
+      }
+     ]
+    },
+    {
+     "config": {
+      "delta": "exact",
+      "ln2": "exact",
+      "first_c": "+73 (statement)",
+      "tail": "(2^v-1)^delta",
+      "vform": "(m2/m) K ...",
+      "Kin": "as printed (truncated)",
+      "X0used": "exact"
+     },
+     "score": 4,
+     "score_any": 4,
+     "steps": [
+      {
+       "step": 1,
+       "printed": "6.9e-32",
+       "value": "6.804e-32",
+       "up": true,
+       "near": false,
+       "trunc": false
+      },
+      {
+       "step": 2,
+       "printed": "5.1e-36",
+       "value": "5.066e-36",
+       "up": true,
+       "near": true,
+       "trunc": false
+      },
+      {
+       "step": 3,
+       "printed": "4.1e-38",
+       "value": "3.956e-38",
+       "up": false,
+       "near": false,
+       "trunc": false
+      },
+      {
+       "step": 4,
+       "printed": "2.3e-39",
+       "value": "2.237e-39",
+       "up": true,
+       "near": false,
+       "trunc": false
+      },
+      {
+       "step": 5,
+       "printed": "2.3e-40",
+       "value": "2.234e-40",
+       "up": true,
+       "near": false,
+       "trunc": false
+      },
+      {
+       "step": 6,
+       "printed": "5.3e-41",
+       "value": "5.147e-41",
+       "up": false,
+       "near": false,
+       "trunc": false
+      },
+      {
+       "step": 7,
+       "printed": "1.11e-43",
+       "value": "1.449e-43",
+       "up": false,
+       "near": false,
+       "trunc": false
+      }
+     ]
+    }
+   ]
+  },
+  "v1/v2 (X0=512*2^60, m=90)": {
+   "n_configs": 384,
+   "n_steps": 4,
+   "full_match_up_or_near": [
+    {
+     "delta": "exact",
+     "ln2": "exact",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "exact",
+     "ln2": "exact",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "exact",
+     "ln2": "exact",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "exact",
+     "ln2": "exact",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "exact",
+     "ln2": "0.6931",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "exact",
+     "ln2": "0.6931",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "exact",
+     "ln2": "0.6931",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "exact",
+     "ln2": "0.6931",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "exact",
+     "ln2": "0.693",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "exact",
+     "ln2": "0.693",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "exact",
+     "ln2": "0.693",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "exact",
+     "ln2": "0.693",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "1.5849",
+     "ln2": "exact",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "1.5849",
+     "ln2": "exact",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "1.5849",
+     "ln2": "exact",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "1.5849",
+     "ln2": "exact",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "1.5849",
+     "ln2": "0.6931",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "1.5849",
+     "ln2": "0.6931",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "1.5849",
+     "ln2": "0.6931",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "1.5849",
+     "ln2": "0.6931",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "1.5849",
+     "ln2": "0.693",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "1.5849",
+     "ln2": "0.693",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "1.5849",
+     "ln2": "0.693",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "1.5849",
+     "ln2": "0.693",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "1.58496",
+     "ln2": "exact",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "1.58496",
+     "ln2": "exact",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "1.58496",
+     "ln2": "exact",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "1.58496",
+     "ln2": "exact",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "1.58496",
+     "ln2": "0.6931",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "1.58496",
+     "ln2": "0.6931",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "1.58496",
+     "ln2": "0.6931",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "1.58496",
+     "ln2": "0.6931",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "1.58496",
+     "ln2": "0.693",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "1.58496",
+     "ln2": "0.693",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "1.58496",
+     "ln2": "0.693",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "1.58496",
+     "ln2": "0.693",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    }
+   ],
+   "full_match_any_rounding": [
+    {
+     "delta": "exact",
+     "ln2": "exact",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "exact",
+     "ln2": "exact",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "exact",
+     "ln2": "exact",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "exact",
+     "ln2": "exact",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "exact",
+     "ln2": "0.6931",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "exact",
+     "ln2": "0.6931",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "exact",
+     "ln2": "0.6931",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "exact",
+     "ln2": "0.6931",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "exact",
+     "ln2": "0.693",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "exact",
+     "ln2": "0.693",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "exact",
+     "ln2": "0.693",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "exact",
+     "ln2": "0.693",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "1.5849",
+     "ln2": "exact",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "1.5849",
+     "ln2": "exact",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "1.5849",
+     "ln2": "exact",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "1.5849",
+     "ln2": "exact",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "1.5849",
+     "ln2": "0.6931",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "1.5849",
+     "ln2": "0.6931",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "1.5849",
+     "ln2": "0.6931",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "1.5849",
+     "ln2": "0.6931",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "1.5849",
+     "ln2": "0.693",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "1.5849",
+     "ln2": "0.693",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "1.5849",
+     "ln2": "0.693",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "1.5849",
+     "ln2": "0.693",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "1.58496",
+     "ln2": "exact",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "1.58496",
+     "ln2": "exact",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "1.58496",
+     "ln2": "exact",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "1.58496",
+     "ln2": "exact",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "1.58496",
+     "ln2": "0.6931",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "1.58496",
+     "ln2": "0.6931",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "1.58496",
+     "ln2": "0.6931",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "1.58496",
+     "ln2": "0.6931",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "1.58496",
+     "ln2": "0.693",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "1.58496",
+     "ln2": "0.693",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "1.58496",
+     "ln2": "0.693",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "1.58496",
+     "ln2": "0.693",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "exact",
+     "ln2": "exact",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "exact",
+     "ln2": "exact",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "exact",
+     "ln2": "exact",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "exact",
+     "ln2": "exact",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "exact",
+     "ln2": "0.6931",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "exact",
+     "ln2": "0.6931",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "exact",
+     "ln2": "0.6931",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "exact",
+     "ln2": "0.6931",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "exact",
+     "ln2": "0.693",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "exact",
+     "ln2": "0.693",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "exact",
+     "ln2": "0.693",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "exact",
+     "ln2": "0.693",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "1.585",
+     "ln2": "exact",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "1.585",
+     "ln2": "exact",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "1.585",
+     "ln2": "exact",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "1.585",
+     "ln2": "exact",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "1.585",
+     "ln2": "0.6931",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "1.585",
+     "ln2": "0.6931",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "1.585",
+     "ln2": "0.6931",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "1.585",
+     "ln2": "0.6931",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "1.585",
+     "ln2": "0.693",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "1.585",
+     "ln2": "0.693",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "1.585",
+     "ln2": "0.693",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "1.585",
+     "ln2": "0.693",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "K ... (no m2/m)",
+     "Kin": "as printed (truncated)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "1.58496",
+     "ln2": "exact",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "1.58496",
+     "ln2": "exact",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "1.58496",
+     "ln2": "exact",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "1.58496",
+     "ln2": "exact",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "1.58496",
+     "ln2": "0.6931",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "1.58496",
+     "ln2": "0.6931",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "1.58496",
+     "ln2": "0.6931",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "1.58496",
+     "ln2": "0.6931",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "1.58496",
+     "ln2": "0.693",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "1.58496",
+     "ln2": "0.693",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    },
+    {
+     "delta": "1.58496",
+     "ln2": "0.693",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "exact"
+    },
+    {
+     "delta": "1.58496",
+     "ln2": "0.693",
+     "first_c": "+73 (statement)",
+     "tail": "sum (2^v-1)^(delta^l)",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "rounded (8.1e20 / 5.9e20)"
+    }
+   ],
+   "baseline": {
+    "config": {
+     "delta": "exact",
+     "ln2": "exact",
+     "first_c": "+73 (statement)",
+     "tail": "(2^v-1)^delta",
+     "vform": "(m2/m) K ...",
+     "Kin": "exact q (our chain)",
+     "X0used": "exact"
+    },
+    "score": 3,
+    "score_any": 4,
+    "steps": [
+     {
+      "step": 1,
+      "printed": "2.5e-37",
+      "value": "2.453e-37",
+      "up": true,
+      "near": true,
+      "trunc": false
+     },
+     {
+      "step": 2,
+      "printed": "2.8e-39",
+      "value": "2.760e-39",
+      "up": true,
+      "near": true,
+      "trunc": false
+     },
+     {
+      "step": 3,
+      "printed": "2.6e-40",
+      "value": "2.534e-40",
+      "up": true,
+      "near": false,
+      "trunc": false
+     },
+     {
+      "step": 4,
+      "printed": "3.9e-41",
+      "value": "3.959e-41",
+      "up": false,
+      "near": false,
+      "trunc": true
+     }
+    ]
+   },
+   "top": [
+    {
+     "config": {
+      "delta": "exact",
+      "ln2": "exact",
+      "first_c": "+73 (statement)",
+      "tail": "(2^v-1)^delta",
+      "vform": "K ... (no m2/m)",
+      "Kin": "as printed (truncated)",
+      "X0used": "exact"
+     },
+     "score": 4,
+     "score_any": 4,
+     "steps": [
+      {
+       "step": 1,
+       "printed": "2.5e-37",
+       "value": "2.452e-37",
+       "up": true,
+       "near": true,
+       "trunc": false
+      },
+      {
+       "step": 2,
+       "printed": "2.8e-39",
+       "value": "2.784e-39",
+       "up": true,
+       "near": true,
+       "trunc": false
+      },
+      {
+       "step": 3,
+       "printed": "2.6e-40",
+       "value": "2.538e-40",
+       "up": true,
+       "near": false,
+       "trunc": false
+      },
+      {
+       "step": 4,
+       "printed": "3.9e-41",
+       "value": "3.909e-41",
+       "up": false,
+       "near": true,
+       "trunc": true
+      }
+     ]
+    },
+    {
+     "config": {
+      "delta": "exact",
+      "ln2": "exact",
+      "first_c": "+73 (statement)",
+      "tail": "(2^v-1)^delta",
+      "vform": "K ... (no m2/m)",
+      "Kin": "as printed (truncated)",
+      "X0used": "rounded (8.1e20 / 5.9e20)"
+     },
+     "score": 4,
+     "score_any": 4,
+     "steps": [
+      {
+       "step": 1,
+       "printed": "2.5e-37",
+       "value": "2.453e-37",
+       "up": true,
+       "near": true,
+       "trunc": false
+      },
+      {
+       "step": 2,
+       "printed": "2.8e-39",
+       "value": "2.786e-39",
+       "up": true,
+       "near": true,
+       "trunc": false
+      },
+      {
+       "step": 3,
+       "printed": "2.6e-40",
+       "value": "2.540e-40",
+       "up": true,
+       "near": false,
+       "trunc": false
+      },
+      {
+       "step": 4,
+       "printed": "3.9e-41",
+       "value": "3.911e-41",
+       "up": false,
+       "near": true,
+       "trunc": true
+      }
+     ]
+    },
+    {
+     "config": {
+      "delta": "exact",
+      "ln2": "exact",
+      "first_c": "+73 (statement)",
+      "tail": "sum (2^v-1)^(delta^l)",
+      "vform": "K ... (no m2/m)",
+      "Kin": "as printed (truncated)",
+      "X0used": "exact"
+     },
+     "score": 4,
+     "score_any": 4,
+     "steps": [
+      {
+       "step": 1,
+       "printed": "2.5e-37",
+       "value": "2.452e-37",
+       "up": true,
+       "near": true,
+       "trunc": false
+      },
+      {
+       "step": 2,
+       "printed": "2.8e-39",
+       "value": "2.784e-39",
+       "up": true,
+       "near": true,
+       "trunc": false
+      },
+      {
+       "step": 3,
+       "printed": "2.6e-40",
+       "value": "2.538e-40",
+       "up": true,
+       "near": false,
+       "trunc": false
+      },
+      {
+       "step": 4,
+       "printed": "3.9e-41",
+       "value": "3.909e-41",
+       "up": false,
+       "near": true,
+       "trunc": true
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "best": {},
+ "step7": {
+  "K_in": 205632218873398596256,
+  "v_formula": "75.594632",
+  "v_needed_for_1_11e_43": "75.742487",
+  "ratio": "1.0019559",
+  "eps_range_for_printed_1_11": [
+   "1.11e-43"
+  ],
+  "note": "m2 = m: eps depends only on K and v; no X0, no 97/54, no +73/+1, no corrigendum-affected tail term matters at this size (the (2^v-1)^delta term is ~1e-14 of the first)."
+ }
+}
